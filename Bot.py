@@ -953,7 +953,7 @@ async def global_message_handler(update: Update, context: ContextTypes.DEFAULT_T
 # =================================================
 
 def main():
-    TOKEN = os.environ.get("BOT_TOKEN", "8737297309:AAHFRV211EkCepvSEQfOyYsWUBoTdxPzxKo")
+    TOKEN = os.environ.get("BOT_TOKEN", "8737297309:AAHQbXBxgpuZEpwclH8BGCQAM94Hqhm0Ark")
     
     job_queue = JobQueue()
     app = ApplicationBuilder().token(TOKEN).job_queue(job_queue).build()
